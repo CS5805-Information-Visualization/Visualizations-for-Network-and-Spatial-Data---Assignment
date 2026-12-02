@@ -1,0 +1,13 @@
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+seaborn>=0.13
+networkx>=3.2
+geopandas>=1.0
+shapely>=2.0
+contextily>=1.6
+geodatasets>=2024.8
+plotly>=5.24
+kaleido>=1.0       # saves the plotly charts (1e, 1f, 1g) as PNG - needs Google Chrome installed
+ipykernel          # Jupyter kernel for VS Code / Jupyter
+nbconvert          # optional: run the notebook from the command line
